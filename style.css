@@ -1,0 +1,117 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.7;
+    background-color: #3697f8;
+    /* Pastel (biru muda) */
+    color: #343a40;
+}
+
+.foto-profil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #f67f1e;
+    /* Pastel oranye */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.header-profil {
+    text-align: center;
+    margin-bottom: 35px;
+    padding: 25px;
+    background-color: #fcfbfc;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+}
+
+.header-profil h1 {
+    color: #d62828;
+    /* Merah tua lembut */
+    font-size: 2.7rem;
+    font-weight: bold;
+    margin: 10px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.header-profil p {
+    color: #6c757d;
+    /* Abu-abu abadi */
+    font-size: 1.1rem;
+    margin: 5px 0;
+}
+
+.bagian {
+    margin-bottom: 30px;
+    padding: 25px;
+    background-color: #fbb438;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+    border-left: 6px solid #060400;
+    /* Pastel kuning emas */
+    transition: transform 0.3s ease;
+}
+
+.bagian:hover {
+    transform: translateX(5px);
+    /* Geser sedikit saat disentuh */
+}
+
+.bagian h2 {
+    color: #050300;
+    /* Kuning oranye pastel */
+    margin-top: 0;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.item {
+    display: flex;
+    gap: 15px;
+    margin: 10px 0;
+    flex-wrap: wrap;
+}
+
+.item span:first-child {
+    font-weight: 700;
+    color: #495057;
+    min-width: 180px;
+}
+
+.sosial-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 10px 0;
+    color: #023e8a;
+    /* Biru tua pastel */
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.sosial-item i {
+    font-size: 1.4rem;
+    text-align: center;
+    color: #0077b6;
+    /* Biru muda pastel */
+}
+
+.sosial-item:hover {
+    color: #0077b6;
+}
+
+footer p {
+    color: #6c757d;
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+}
